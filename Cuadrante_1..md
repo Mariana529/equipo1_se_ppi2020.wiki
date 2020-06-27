@@ -2,7 +2,7 @@
 Fast Food.
 
 # DIAGRAMA ESPINA DE PESCADO.
-(https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/por%20falta%20de%20publicidad%2C%20turistas%20no%20conocen%20varios%20lugares%20dentro%20del%20corregimiento%20de%20santa%20elena%20(1).png)
+![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/por%20falta%20de%20publicidad%2C%20turistas%20no%20conocen%20varios%20lugares%20dentro%20del%20corregimiento%20de%20santa%20elena%20(1).png)
 
 # DECLARACIÓN DE LA SITUACIÓN DEL PROBLEMA.
  En el corregimiento de Santa Elena hay varios restaurantes muchos de estos cuentan con servicio a domicilio, pero lo habitantes del corregimiento no tienen el conocimiento de varias aplicaciones para poder adquirir su servicio y estos tampoco cuentan con una página en la cual se pueda ver sus menús.Este problema está causado por la falta de información y tiene efecto en una menor cantidad de ventas de cada uno de los restaurantes.
