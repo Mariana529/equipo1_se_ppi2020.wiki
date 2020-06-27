@@ -8,7 +8,8 @@ Fast Food
  En el corregimiento de Santa Elena hay varios restaurantes muchos de estos cuentan con servicio a domicilio, pero lo habitantes del corregimiento no tienen el conocimiento de varias aplicaciones para poder adquirir su servicio y estos tampoco cuentan con una página en la cual se pueda ver sus menús.Este problema está causado por la falta de información y tiene efecto en una menor cantidad de ventas de cada uno de los restaurantes.
 
 # IDENTIFICACIÓN DE LOS INTERESADOS
-![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/2020-06-27%20(2).png))
+![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/Interesados.png)
+
 ## DESCRIPCIÓN DE LOS INTERESADOS
 ADMINISTRADORES DE FAST FOOD: personas a las cuales les gustaría instalar la aplicación.
 
