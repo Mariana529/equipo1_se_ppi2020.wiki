@@ -1,2 +1,0 @@
-# Espina De Pescado
-https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/por%20falta%20de%20publicidad%2C%20turistas%20no%20conocen%20varios%20lugares%20dentro%20del%20corregimiento%20de%20santa%20elena%20(1).png
