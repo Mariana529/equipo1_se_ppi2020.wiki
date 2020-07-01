@@ -21,7 +21,7 @@ AYUDANTE DE SERVICIO A DOMICILIO:persona interesada en llevar los alimentos al h
 ![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/2020-06-27%20(3).png)
 
 # VALIDACIÓN DE 5 USUARIOS.
-
+![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/WhatsApp%20Image%202020-06-30%20at%206.46.38%20PM.jpeg)
 
 
 
