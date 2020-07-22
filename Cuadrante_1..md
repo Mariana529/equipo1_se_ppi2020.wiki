@@ -9,7 +9,7 @@ Fast Food.
 
 # IDENTIFICACIÓN Y DESCRIPCIÓN DE LOS INTERESADOS.
 
-ADMINISTRADORES DE FAST FOOD: personas se encargaran de manejar la app.
+ADMINISTRADORES DE FAST FOOD: personas encargadas de manejar la app.
 
 ![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/ADMI.png)
 
