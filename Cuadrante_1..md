@@ -14,7 +14,8 @@ ADMINISTRADORES DE FAST FOOD: personas se encargaran de manejar la app.
 ![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/ADMI.png)
 
 
-CLIENTES QUE VISITAN NUESTRA APP: usuarios interesados en que nuestra app funcione como ellos siempre han querido (buen servicio, rápido domicilio).
+CLIENTES QUE VISITAN NUESTRA APP: usuarios interesados en que nuestra app funcione como ellos siempre han querido (buen servicio, rápido domicilio). 
+
 ![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/CLIENTES.png)
 
 AYUDANTE DE SERVICIO A DOMICILIO:persona interesada en llevar los alimentos al hogar de cada usuario.
