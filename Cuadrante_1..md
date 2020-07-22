@@ -8,14 +8,18 @@ Fast Food.
  En el corregimiento de Santa Elena hay varios restaurantes muchos de estos cuentan con servicio a domicilio, pero lo habitantes del corregimiento no tienen el conocimiento de varias aplicaciones para poder adquirir su servicio y estos tampoco cuentan con una página en la cual se pueda ver sus menús.Este problema está causado por la falta de información y tiene efecto en una menor cantidad de ventas de cada uno de los restaurantes.
 
 # IDENTIFICACIÓN Y DESCRIPCIÓN DE LOS INTERESADOS.
-![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/Interesados.png)
 
-## DESCRIPCIÓN.
-ADMINISTRADORES DE FAST FOOD: personas a las cuales les gustaría instalar la aplicación.
+ADMINISTRADORES DE FAST FOOD: personas se encargaran de manejar la app.
+
+![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/ADMI.png)
+
 
 CLIENTES QUE VISITAN NUESTRA APP: usuarios interesados en que nuestra app funcione como ellos siempre han querido (buen servicio, rápido domicilio).
+![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/CLIENTES.png)
 
 AYUDANTE DE SERVICIO A DOMICILIO:persona interesada en llevar los alimentos al hogar de cada usuario.
+
+![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/DOMICILIO.png)
 
 # VISIÓN DEL PRODUCTO.
 ![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/2020-06-27%20(3).png)
