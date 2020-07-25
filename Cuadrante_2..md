@@ -8,6 +8,7 @@
 # VALIDACIONES CON 5 USUARIOS 
 ![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/WhatsApp%20Image%202020-07-24%20at%206.07.19%20PM.jpeg)
 ![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/WhatsApp%20Image%202020-07-24%20at%206.07.46%20PM.jpeg)
+![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/WhatsApp%20Image%202020-07-24%20at%206.08.26%20PM.jpeg)
 
 # CUADRO DE OBJETOS APLICANDO METODOLOGÍA OOUX
 
