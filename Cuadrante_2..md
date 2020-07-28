@@ -12,7 +12,7 @@
 ![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/WhatsApp%20Image%202020-07-24%20at%206.08.43%20PM.jpeg)
 
 # CUADRO DE OBJETOS APLICANDO METODOLOGÍA OOUX
-
+![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/Jam%20sin%20t%C3%ADtulo%201%20(1).png)
 
 # FLUJO DE TAREAS POR FUNCIONALIDADES 
 
