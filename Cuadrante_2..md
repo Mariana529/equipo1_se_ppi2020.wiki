@@ -1,4 +1,5 @@
 # HISTORIAS DE USUARIOS Y CRITERIOS DE ACEPTACIÓN 
+![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/WhatsApp%20Image%202020-07-28%20at%2010.08.55%20PM.jpeg)
 
 # MAPA DE HISTORIA DE USUARIOS
 
