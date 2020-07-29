@@ -6,17 +6,6 @@
 
 
 # PROTOTIPO SUCIO O DE BAJA FIDELIDAD
-![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/IMG-20200728-WA0055.jpg)
-![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/IMG-20200728-WA0047.jpg)
-![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/IMG-20200728-WA0048.jpg)
-![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/IMG-20200728-WA0049.jpg)
-![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/IMG-20200728-WA0050.jpg)
-![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/IMG-20200728-WA0051.jpg)
-![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/IMG-20200728-WA0052.jpg)
-![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/IMG-20200728-WA0053.jpg)
-![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/IMG-20200728-WA0054.jpg)
-![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/IMG-20200728-WA0056.jpg)
-
 
 # VALIDACIONES CON 5 USUARIOS 
 ![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/WhatsApp%20Image%202020-07-24%20at%206.07.19%20PM.jpeg)
