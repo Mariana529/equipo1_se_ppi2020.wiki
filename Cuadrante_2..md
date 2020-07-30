@@ -6,7 +6,6 @@
 
 
 # PROTOTIPO SUCIO O DE BAJA FIDELIDAD
-![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/2020-06-27 (3).png)
 
 # VALIDACIONES CON 5 USUARIOS 
 ![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/WhatsApp%20Image%202020-07-24%20at%206.07.19%20PM.jpeg)
