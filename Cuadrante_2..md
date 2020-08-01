@@ -23,4 +23,4 @@
 
 # PROTOTIPO DE ALTA FIDELIDAD 
 
-https://marvelapp.com/prototype/4ie52hi
+https://marvelapp.com/prototype/4ie52hi/screen/70865742
