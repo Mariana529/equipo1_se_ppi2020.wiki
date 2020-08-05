@@ -20,7 +20,7 @@
 ![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/Jam%20sin%20t%C3%ADtulo%201%20(1).png)
 
 # FLUJO DE TAREAS POR FUNCIONALIDADES 
-![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/Screenshot_20200805-125520_Gallery.jpg)
+
 
 # PROTOTIPO DE ALTA FIDELIDAD
 
