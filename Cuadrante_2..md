@@ -21,7 +21,7 @@
 
 # FLUJO DE TAREAS POR FUNCIONALIDADES 
 
-
+![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/Jam sin título 1.png)
 # PROTOTIPO DE ALTA FIDELIDAD 
 
 https://marvelapp.com/prototype/4ie52hi/screen/70865742
