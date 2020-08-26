@@ -24,4 +24,4 @@
 ![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/Jam%20sin%20t%C3%ADtulo%201%20(2).png)
 
 # PROTOTIPO DE ALTA FIDELIDAD
-https://marvelapp.com/prototype/4ie52hi/screen/70865742
+https://marvelapp.com/prototype/4ie52hi
