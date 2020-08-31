@@ -7,12 +7,7 @@ Fast Food.
 # DECLARACIÓN DE LA SITUACIÓN DEL PROBLEMA.
  En el corregimiento de Santa Elena hay varios restaurantes muchos de estos cuentan con servicio a domicilio, pero lo habitantes del corregimiento no tienen el conocimiento de varias aplicaciones para poder adquirir su servicio y estos tampoco cuentan con una página en la cual se pueda ver sus menús.Este problema está causado por la falta de información y tiene efecto en una menor cantidad de ventas de cada uno de los restaurantes.
 
-# IDENTIFICACIÓN Y DESCRIPCIÓN DE LOS INTERESADOS.
-
-ADMINISTRADORES DE FAST FOOD: personas encargadas de manejar la app.
-
-![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/ADMI.png)
-
+# IDENTIFICACIÓN Y DESCRIPCIÓN DE LOS INTERESADOS
 
 CLIENTES QUE VISITAN NUESTRA APP: usuarios interesados en que nuestra app funcione como ellos siempre han querido (buen servicio, rápido domicilio). 
 
