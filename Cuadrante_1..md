@@ -13,9 +13,8 @@ CLIENTES QUE VISITAN NUESTRA APP: usuarios interesados en que nuestra app funcio
 
 ![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/Usuario_cliente.png)
 
-AYUDANTE DE SERVICIO A DOMICILIO:persona interesada en llevar los alimentos al hogar de cada usuario.
-
-![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/DOMICILIO.png)
+USUARIO RESTAURANTE:Usuario que ingresara información sobre su restaurante
+![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/Usuario_restaurant.png)
 
 # VISIÓN DEL PRODUCTO.
 ![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/WhatsApp%20Image%202020-08-18%20at%203.46.17%20PM.jpeg)
