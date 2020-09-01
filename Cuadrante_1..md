@@ -9,7 +9,7 @@ Fast Food.
 
 # IDENTIFICACIÓN Y DESCRIPCIÓN DE LOS INTERESADOS
 
-)
+
 
 # VISIÓN DEL PRODUCTO.
 ![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/WhatsApp%20Image%202020-08-18%20at%203.46.17%20PM.jpeg)
