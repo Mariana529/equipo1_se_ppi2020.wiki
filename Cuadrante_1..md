@@ -9,6 +9,8 @@ Fast Food.
 
 # IDENTIFICACIÓN Y DESCRIPCIÓN DE LOS INTERESADOS
 ![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/Identificacion.png)
+![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/Clientes.png)
+![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/Restaurantes.png)
 
 # VISIÓN DEL PRODUCTO.
 ![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/WhatsApp%20Image%202020-08-18%20at%203.46.17%20PM.jpeg)
