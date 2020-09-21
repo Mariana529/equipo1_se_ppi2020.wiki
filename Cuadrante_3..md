@@ -1,19 +1,19 @@
-# Implementación en el Frontend# 
+# Implementación en el Frontend
 
 
-# Diseño modelo entidad relación# 
+# Diseño modelo entidad relación
 
 
-# Definir los servicios de Backend# 
+# Definir los servicios de Backend 
 
 
-# Diseño modelo lógico de datos# 
+# Diseño modelo lógico de datos 
 
 
-# Construcción de la BD# 
+# Construcción de la BD
 
 
-# Construir los servicios principales de Backend# 
+# Construir los servicios principales de Backend 
 
 
-# Validación 5 usuarios# 
+# Validación 5 usuarios
