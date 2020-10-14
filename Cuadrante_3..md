@@ -6,7 +6,13 @@ https://txohi.csb.app/
 
 
 # Definir los servicios de Backend. 
-
+![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/1.png)
+![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/2.png)
+![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/3.png)
+![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/4.png)
+![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/5.png)
+![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/6.png)
+![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/7.png)
 
 # Diseño modelo lógico de datos. 
 
