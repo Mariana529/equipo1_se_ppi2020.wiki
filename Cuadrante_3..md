@@ -26,3 +26,4 @@ https://txohi.csb.app/
 # Validación 5 usuarios.
 ![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/WhatsApp%20Image%202020-10-28%20at%2011.22.10%20AM.jpeg)
 ![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/WhatsApp%20Image%202020-10-28%20at%2011.22.43%20AM.jpeg)
+![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/WhatsApp%20Image%202020-10-28%20at%2011.23.05%20AM.jpeg)
