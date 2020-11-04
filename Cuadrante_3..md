@@ -2,8 +2,7 @@
 https://equipo1-se-ppi2020.vercel.app
 
 # Diseño modelo entidad relación.
-![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/Untitled%20Diagram%20(2).png)
-
+![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/Untitled%20Diagram%20(4).png)
 
 # Definir los servicios de Backend. 
 ![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/Imag1.png)
