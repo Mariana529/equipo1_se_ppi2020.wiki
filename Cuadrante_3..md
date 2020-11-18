@@ -21,6 +21,7 @@ https://equipo1-se-ppi2020.vercel.app
 ![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/WhatsApp%20Image%202020-11-11%20at%2010.50.50%20AM%20(3).jpeg)
 ![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/WhatsApp%20Image%202020-11-11%20at%2010.50.50%20AM%20(4).jpeg)
 ![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/m1.jpg)
+![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/m2.jpg)
 
 
 
