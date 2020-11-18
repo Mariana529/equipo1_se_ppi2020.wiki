@@ -11,6 +11,7 @@ https://equipo1-se-ppi2020.vercel.app
 ![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/img4.jpg)
 ![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/img5.jpg)
 ![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/img6.jpg)
+https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/m1.jpg
 
 
 # Diseño modelo lógico de datos. 
