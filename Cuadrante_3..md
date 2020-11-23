@@ -30,12 +30,12 @@ https://equipo1-se-ppi2020.vercel.app
 # Construcción de la BD.
 ![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/BASE.png)
 ![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/CLIENTE.png)
-![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/RESTAURANTE.png)
-![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/MEN%C3%9A.png)
-![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/HACER_PEDIDO.png)
-![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/PEDIDOS.png)
 ![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/CALIFICACI%C3%93N.png)
+![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/HACER_PEDIDO.png)
+![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/RESTAURANTE.png)
+![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/PEDIDOS.png)
 ![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/TENER.png)
+![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/MEN%C3%9A.png)
 ![](https://github.com/Mariana529/equipo1_se_ppi2020/blob/master/ENLACE.png)
 
 # Construir los servicios principales de Backend. 
